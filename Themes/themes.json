@@ -1,0 +1,75 @@
+{
+  "schema": 2,
+  "rules": [
+    {
+      "id": "newyear",
+      "start": "12-28",
+      "end": "01-06",
+      "priority": 50,
+      "splash": "newyear_splash.png",
+      "logo": "newyear_logo.png",
+      "hero": "newyear_hero.png",
+      "claim": "newyear_claim.png"
+    },
+    {
+      "id": "winter",
+      "start": "12-01",
+      "end": "02-29",
+      "priority": 10,
+      "splash": "winter_splash.png",
+      "logo": "winter_logo.png",
+      "hero": "winter_hero.png",
+      "claim": "winter_claim.png"
+    },
+    {
+      "id": "spring",
+      "start": "04-01",
+      "end": "04-30",
+      "priority": 10,
+      "splash": "spring_splash.png",
+      "logo": "spring_logo.png",
+      "hero": "spring_hero.png",
+      "claim": "spring_claim.png"
+    },
+    {
+      "id": "summer",
+      "start": "06-01",
+      "end": "08-31",
+      "priority": 10,
+      "splash": "summer_splash.png",
+      "logo": "summer_logo.png",
+      "hero": "summer_hero.png",
+      "claim": "summer_claim.png"
+    },
+    {
+      "id": "autumn",
+      "start": "09-15",
+      "end": "11-30",
+      "priority": 10,
+      "splash": "autumn_splash.png",
+      "logo": "autumn_logo.png",
+      "hero": "autumn_hero.png",
+      "claim": "autumn_claim.png"
+    },
+    {
+      "id": "christmas",
+      "start": "12-16",
+      "end": "12-27",
+      "priority": 50,
+      "splash": "christmas_splash.png",
+      "logo": "christmas_logo.png",
+      "hero": "christmas_hero.png",
+      "claim": "christmas_claim.png"
+    },
+    {
+      "id": "easter",
+      "easterStart": -10,
+      "easterEnd": 3,
+      "priority": 50,
+      "splash": "easter_splash.png",
+      "logo": "easter_logo.png",
+      "hero": "easter_hero.png",
+      "claim": "easter_claim.png"
+    }
+  ]
+}
