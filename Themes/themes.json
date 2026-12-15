@@ -53,7 +53,7 @@
     },
     {
       "id": "christmas",
-      "start": "12-16",
+      "start": "12-15",
       "end": "12-27",
       "priority": 50,
       "splash": "christmas_splash.png",
