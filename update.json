@@ -1,7 +1,7 @@
 {
-  "Version": "1.25",
+  "Version": "11.25",
   "DownloadUrl": "https://github.com/erikmokryo2/O2BiznisExpert-Updates/releases/download/v.1.25/O2BiznisExpertKalkulacka.zip",
-  "Sha256": "cd50321cb2ebeeaf03347a1b2b1639e4d6d6cb4af501479c6f16f45047a7bd99",
+  "Sha256": "096c62cb455550cb567cf980ceef5224103b566d6d49923bf14659f1954d0592",
   "Notes": "O2 Biznis Expert Kalkulačka",
   "Mandatory": false
 }
