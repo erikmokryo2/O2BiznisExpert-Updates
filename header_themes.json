@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "default": {
+    "logo": "default_logo.png",
+    "background": "default_background.png"
+  },
+  "themes": []
+}
