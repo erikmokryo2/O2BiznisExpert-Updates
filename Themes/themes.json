@@ -3,7 +3,7 @@
   "rules": [
     {
       "id": "newyear",
-      "start": "12-28",
+      "start": "12-27",
       "end": "01-06",
       "priority": 50,
       "splash": "newyear_splash.png",
